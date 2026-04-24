@@ -1,0 +1,22 @@
+{
+    "2500090211": {
+        "name": "Nandini\\",
+        "marks": {
+            "math": 92
+        },
+        "attendance": [
+            "P",
+            "P",
+            "P"
+        ]
+    },
+    "101": {
+        "name": "virat",
+        "marks": {
+            "maths": 100
+        },
+        "attendance": [
+            "P"
+        ]
+    }
+}
